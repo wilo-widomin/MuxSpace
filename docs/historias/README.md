@@ -1,8 +1,6 @@
 # Backlog de historias de usuario
 
-26 historias que ejecutan las **fases 2 a 6** de
-[`../plans/seguridad-y-qa.md`](../plans/seguridad-y-qa.md). Las fases 0 y 1
-(las correcciones de seguridad) se hicieron a mano; ver PR #1.
+26 historias de las fases 2 a 6 del proyecto.
 
 Antes de tocar nada: [`contexto-tecnico.md`](contexto-tecnico.md). Contiene
 las reglas del proyecto y el

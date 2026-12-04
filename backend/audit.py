@@ -2,8 +2,7 @@
 
 Este panel corre comandos como el usuario que lo arranca. Hasta ahora no
 quedaba traza de **qué** comando se ejecutó, en qué sesión, cuándo ni desde
-qué IP: precisamente el log que se necesita el día que pase algo (hallazgo S8
-de `docs/auditoria-2026-07.md`).
+qué IP: precisamente el log que se necesita el día que pase algo.
 
 Formato: **JSONL**, un objeto por línea, en `data/audit.log`. Se elige por lo
 aburrido que es: se lee con `tail`, se filtra con `grep`, se procesa con `jq`

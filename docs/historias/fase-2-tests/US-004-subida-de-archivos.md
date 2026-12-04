@@ -95,8 +95,6 @@ real.
   US. Un test que solo compruebe el 409 pasaría igual con el bug puesto si
   alguien cambia el código de error: **comprueba siempre el efecto en el
   filesystem**.
-- La PoC original está en `docs/auditoria-2026-07.md`, sección S3, con los
-  comandos exactos. Tradúcela a pytest tal cual.
 - Objetivo de cobertura para los endpoints de subida: **≥85%**.
 
 ## Registro de ejecución

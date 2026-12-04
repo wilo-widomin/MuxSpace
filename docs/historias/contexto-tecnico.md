@@ -3,12 +3,6 @@
 Lo que hay que saber de MuxSpace **antes** de tocar una línea. Todas las US
 de `docs/historias/` dan esto por leído.
 
-Origen del backlog: [`../auditoria-2026-07.md`](../auditoria-2026-07.md) (el
-análisis) y [`../plans/seguridad-y-qa.md`](../plans/seguridad-y-qa.md) (el
-plan). Las fases 0 y 1 se hicieron a mano; de la 2 a la 6 salen de aquí.
-
----
-
 ## Qué es esto
 
 Un panel web que gestiona sesiones de tmux. `send-command`,

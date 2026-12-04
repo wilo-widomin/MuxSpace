@@ -5,8 +5,6 @@ tmux de forma simultánea desde el navegador. No es un emulador de terminal:
 es un panel de control sobre el servidor tmux del usuario que ejecuta el
 backend.
 
-![Tres sesiones de tmux abiertas en el grid, con la barra lateral de espacios, biblioteca y pegado de imágenes a la izquierda](docs/img/muxspace.png)
-
 Qué hace:
 
 - **Sesiones de tmux**: listar, crear, abrir/cerrar su vista en un *grid*
@@ -404,9 +402,7 @@ muxspace/
     ├── onboarding.md          # Guía de puesta en marcha paso a paso
     ├── muxspace.md            # Especificación
     ├── mtls.md                # Acceso por certificado de cliente
-    ├── auditoria-2026-07.md   # Auditoría de seguridad y calidad
     └── plans/
-        ├── seguridad-y-qa.md  # Plan de corrección de la auditoría
         └── i18n.md            # Plan de internacionalización
 ```
 
@@ -554,13 +550,6 @@ Escribir en el log **nunca** tumba una petición: si el disco se llena o los
 permisos cambian, el error se traga y la acción sigue adelante. Un panel
 que deja de funcionar porque no puede escribir su propio log de auditoría
 es peor que un panel sin log.
-
-> **Auditoría (2026-07-27)**: los **17 hallazgos están corregidos**, incluidos
-> los dos de severidad alta (cabeceras de seguridad y API accesible sin
-> autenticación desde localhost). Informe completo, con el porqué de cada uno,
-> en [`docs/auditoria-2026-07.md`](docs/auditoria-2026-07.md); el plan de
-> corrección que se siguió, en
-> [`docs/plans/seguridad-y-qa.md`](docs/plans/seguridad-y-qa.md).
 
 ## Producción
 

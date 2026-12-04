@@ -30,16 +30,6 @@ rutas con datos de otros proyectos, nombres de clientes, contenido de un
 una captura publicada no se puede despublicar. Si hace falta, monta la escena
 en sesiones de tmux creadas para la foto en vez de fotografiar tu trabajo.
 
-## Lo que ya está
-
-### `muxspace.png` — el panel entero
-
-Portada del `README.md`, justo debajo del párrafo de apertura. Tres sesiones
-de tmux repartiéndose el grid y la barra lateral completa a la izquierda.
-Responde a "¿qué es esto?" antes de que nadie lea una línea.
-
-Rehacer si cambia la disposición general (grid, barra lateral, cabecera).
-
 ## Lo que falta
 
 En orden de rentabilidad. Las tres primeras son capturas —las haces tú—; la
